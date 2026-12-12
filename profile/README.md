@@ -1,125 +1,15 @@
-# JaMedadi — Best Iranian Open Source Team for Python Projects
+<div align="center">
 
-JaMedadi is an Iranian open-source team focused on building minimal, real-world Python clones inspired by top Iranian startups.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><a href="https://github.com/orgs/jamedadi/people"><img src="./assets/hero-light.svg" width="100%" alt="JaMedadi — open-source backends in Python. Every developer is a pencil; our maintainers are the pencils in this case: Peyman Rashidi (BimeBazar), Mohammad Mahdi Yazdani (Yektanet), Hamed Khosravi (Achareh), Zahra Jamshidi (Snapp!), Pouria Shafiee (Snapp!), AmirHossein Bonakdar (Snapp!) and Reza Mobaraki (Aban Tether)." /></a></picture>
 
-Our mission is simple:
-> Help Iranian developers learn backend engineering by studying clean, real project structures — built by Iranian developers, for Iranian developers.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/philosophy-dark.svg" /><img src="./assets/philosophy-light.svg" width="100%" alt="Jamedadi is Persian for pencil case: literally, a place for pencils. Why a pencil case? Write: every developer is a pencil. Erase: we refactor and delete without ego. Sharpen: years of code make you sharper. Together: different colors and sizes, one case." /></picture>
 
-We believe practical coding is the fastest way to level up your skills.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divar-dark.svg" /><a href="https://github.com/jamedadi/Divar"><img src="./assets/divar-light.svg" width="49%" alt="Divar — Classifieds marketplace with search and payments" /></a></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/yummy-dark.svg" /><a href="https://github.com/jamedadi/yummy"><img src="./assets/yummy-light.svg" width="49%" alt="yummy — Food ordering: restaurants, menus, carts, orders" /></a></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/jobnet-dark.svg" /><a href="https://github.com/jamedadi/jobnet"><img src="./assets/jobnet-light.svg" width="49%" alt="jobnet — Job board API for companies and candidates" /></a></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/freedjancer-dark.svg" /><a href="https://github.com/jamedadi/FreeDjancer"><img src="./assets/freedjancer-light.svg" width="49%" alt="FreeDjancer — Freelance marketplace backend" /></a></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkak-dark.svg" /><a href="https://github.com/jamedadi/linkak"><img src="./assets/linkak-light.svg" width="49%" alt="linkak — Link shortener, built test-first" /></a></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/django-digital-wallet-dark.svg" /><a href="https://github.com/jamedadi/django-digital-wallet"><img src="./assets/django-digital-wallet-light.svg" width="49%" alt="django-digital-wallet — Wallets, deposits and withdrawals" /></a></picture>
 
----
+<br />
 
-## Why JaMedadi?
+<sub>Issues and pull requests are welcome in every repository · <a href="https://www.linkedin.com/company/jamedadi">LinkedIn</a></sub>
 
-- Open source with ❤️ from Iran.
-- Minimal and clean Python projects.
-- Inspired by successful Iranian startups.
-- Educational, real-world codebases.
-- Focused on backend engineering.
-
-We want JaMedadi to become the go-to open-source resource for Iranian backend developers.
-
-
----
-
-## Core Members
-
-<!-- TOP-CONTRIBUTORS-LIST:START -->
-<!-- prettier-ignore -->
-
-<table>
-<tr>
-  <td align="center">
-    <a href="https://github.com/athfemoiur">
-      <img src="https://avatars.githubusercontent.com/u/75484782?v=4" width="150px" style="border-radius: 10%;" alt="AmirHossein Bonakdar" />
-      <br /><b>AmirHossein Bonakdar</b>
-    </a>
-    <br />
-    <span style="font-size: 16px;"><b>Software Engineer at Snapp!</b></span>
-  </td>
-  <td align="center">
-    <a href="https://github.com/MrMohammadY">
-      <img src="https://avatars.githubusercontent.com/u/58851496?v=4" width="150px" style="border-radius: 10%;" alt="Mohammad Mahdi Yazdani" />
-      <br /><b>Mohammad Mahdi Yazdani</b>
-    </a>
-    <br />
-    <span style="font-size: 16px;"><b>Software Engineer at Yektanet</b></span>
-  </td>
-</tr>
-<tr>
-  <td align="center">
-    <a href="https://github.com/PEMIDI">
-      <img src="https://avatars.githubusercontent.com/u/19213272?v=4" width="150px" style="border-radius: 10%;" alt="Peyman Rashidi | Pemidi" />
-      <br /><b>Peyman Rashidi | PEMIDI</b>
-    </a>
-    <br />
-    <span style="font-size: 16px;"><b>Software Engineer at BimeBazar</b></span>
-  </td>
-  <td align="center">
-    <a href="https://github.com/HaamedKhosravii">
-      <img src="https://avatars.githubusercontent.com/u/74541595?v=4" width="150px" style="border-radius: 10%;" alt="Hamed Khosravi" />
-      <br /><b>Hamed Khosravi</b>
-    </a>
-    <br />
-    <span style="font-size: 16px;"><b>Software Engineer at Achareh</b></span>
-  </td>
-</tr>
-  <tr>
-  <td align="center">
-    <a href="https://github.com/zhra-jm">
-      <img src="https://avatars.githubusercontent.com/u/73420544?v=4" width="150px" alt="Zahra JM" />
-      <br /><b>Zahra Jamshidi</b>
-    </a>
-    <br />
-    <b>Software Engineer at Snapp!</b>
-  </td>
-      <td align="center">
-    <a href="https://github.com/Udmx">
-      <img src="https://avatars.githubusercontent.com/u/59397697?v=4/" width="150px" alt="Pouria Shafiee" />
-      <br /><b>Pouria Shafiee</b>
-    </a>
-    <br />
-    <b>Software Engineer at Snapp!</b>
-  </td>
-</tr>
-<tr>
-  <td align="center">
-    <a href="https://github.com/MrRezoo">
-      <img src="https://avatars.githubusercontent.com/u/35008759?v=4" width="150px" alt="Reza Mobaraki" />
-      <br /><b>Reza Mobaraki</b>
-    </a>
-    <br />
-    <b>Software Engineer at Aban Tether</b>
-  </td>
-</tr>
-</table>
-
-
----
-
-## Connect with Us
-
-Stay tuned for more open-source projects and contributions from the Iranian developer community.
-
-Follow JaMedadi on [LinkedIn](https://ir.linkedin.com/company/jamedadi)
-
----
-
-## Contribution
-
-We welcome contributors who share our passion.
-
-- Fork
-- Code
-- Pull Request
-- Help us grow the Iranian open-source ecosystem ❤️
-
----
-
-## License
-
-MIT License — Free to use, modify, and share.
-
----
-
-> Proudly crafted by Iranian backend engineers 🇮🇷
+</div>
